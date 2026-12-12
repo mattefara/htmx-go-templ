@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/a-h/templ v0.3.1118
 	github.com/labstack/echo/v4 v4.16.6
-	github.com/labstack/echo/v5 v5.4.7
+	github.com/labstack/echo/v5 v5.5.0
 )
 
 require (
